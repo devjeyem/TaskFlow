@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Path for storing captured images in the app's cache directory -->
+    <cache-path
+        name="captured_images"
+        path="images/" />
+    
+    <!-- External files directory for more persistent storage -->
+    <external-files-path
+        name="external_images"
+        path="Pictures/" />
+</paths>
